@@ -1,7 +1,7 @@
 Master List
 
 
-### Profit
+## Profit
 - make an automated email / landing page for once they are funded (e.g. "here's what's next")
 
 - [[payments|payments]]
