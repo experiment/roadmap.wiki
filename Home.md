@@ -1,10 +1,10 @@
 Master List
 
 
-# Profit
+### Profit
 - make an automated email / landing page for once they are funded (e.g. "here's what's next")
 
-- payments
+- [[payments|payments]]
 	- anchoring
 	- fee structure
 
@@ -26,7 +26,7 @@ Master List
 	- failed projects
 	- successful projects
 
-# Product
+### Product
 - forum
 
 - project page
@@ -88,7 +88,7 @@ Master List
 	- biohackerspace map
 
 
-# Non-technical Product / Community
+### Non-technical Product / Community
 - journal club
 - design celebratory stationary / custom letterpress
 - review
