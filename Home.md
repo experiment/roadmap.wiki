@@ -1,3 +1,5 @@
+[[Expanded version]]
+
 ## [[Profit]]
 - [[emails]]
 - [[dashboard]]
