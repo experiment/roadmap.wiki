@@ -1,0 +1,15 @@
+# [[Profit]]
+- emails
+	- make an automated email / landing page for once they are funded (e.g. "here's what's next")
+	- stretch goal automated email
+	- email for when money theoretically hits bank account http://github.com/experiment/experiment-prod/issues/3624 (ping! check your bank/mail!)
+	- Analytics: stop analytics emails after project funded http://github.com/experiment/experiment-prod/issues/5033
+	- Analytics: Happy Wednesday! Your Experiment Project Metrics email
+	- Analytics: make a really great analytics email
+	- Prodding: prodding email idea http://github.com/experiment/experiment-prod/issues/5896
+	- Prodding: split email http://github.com/experiment/experiment-prod/issues/5831
+	- Prodding: projects launched email use short link http://github.com/experiment/experiment-prod/issues/6061
+	- Prodding: what do i do if my project fails? how do i close out the campaign? #1088
+	- if your donation was matched, email to give you good feels http://github.com/experiment/experiment-prod/issues/4155
+	- Email researchers when all donations have been successful (or failed) http://github.com/experiment/experiment-prod/issues/3510
+	- check list as questions http://github.com/experiment/experiment-prod/issues/5781
