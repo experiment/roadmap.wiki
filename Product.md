@@ -5,7 +5,7 @@ back to [[home]]
 
 - [[forum]]
 
-- [[project page|project]]
+- [[project|project page]]
 	- user FAQ feature
 	- references
 	- methods & protocols
