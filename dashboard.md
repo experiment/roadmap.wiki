@@ -1,4 +1,5 @@
 Dashboard
+back to [[product]]
 
 - ability to make short links in dashboard
 - give ability to copy source link experiment/experiment-prod/issues/5751
