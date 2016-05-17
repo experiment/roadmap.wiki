@@ -5,8 +5,8 @@ Master List
 - make an automated email / landing page for once they are funded (e.g. "here's what's next")
 
 - [[payments|payments]]
-	- anchoring
-	- fee structure
+ - anchoring
+ - fee structure
 
 - payouts
 	- automate!
