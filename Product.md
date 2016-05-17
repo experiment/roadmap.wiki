@@ -3,9 +3,9 @@ back to [[home]]
 
 ***
 
-- forum
+- [[forum]]
 
-- project page
+- [[project page|project]]
 	- user FAQ feature
 	- references
 	- methods & protocols
