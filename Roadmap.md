@@ -1,4 +1,4 @@
-# Profit
+## Profit
 - [[emails]]
 - [[dashboard]]
 - [[payments]]
@@ -7,7 +7,7 @@
 - [[outbound]]
 
 
-# Product
+## Product
 - [[forum|forum]]
 - [[project page|project page]]
 - [[project create|project create]]
