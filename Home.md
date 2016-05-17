@@ -1,14 +1,13 @@
-Master List
-
+# Roadmap
 
 ## Profit
 - make an automated email / landing page for once they are funded (e.g. "here's what's next")
 
-- [[payments|payments]]
+- [[Payments|payments]]
   - anchoring
   - fee structure
 
-- payouts
+- Payouts
 	- automate!
 		- payout info chaser if they do not input within X days (combine w/ front)
 		- automatic payout letter if they want a check
