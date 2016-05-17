@@ -20,4 +20,4 @@
 - [[education|education]]
 - [[crazy ideas/not yet?|crazy ideas/not yet?]]
 
-# [[Non-technical Product / Community|Community]]
+## [[Non-technical Product / Community|Community]]
